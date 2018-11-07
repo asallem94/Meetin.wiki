@@ -1,6 +1,6 @@
 # Database Schema
 
-`users`
+### `users`
 
 |column name         | data type | details                    |
 |--------------------|:---------:|---------------------------:|
@@ -17,7 +17,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-`groups`
+### `groups`
 
 |column name       | data type	   | details                   |
 |------------------|:-------------:|:--------------------------|
@@ -36,7 +36,7 @@
 * `user_id` references users
 * index on `user_id`
 
-`events`
+### `events`
 
 |column name       | data type	   | details                   |
 |------------------|:-------------:|:--------------------------|
@@ -62,7 +62,7 @@
 * index on `user_id`
 * index on `group_id`
 
-`discussions`
+### `discussions`
 
 |column name     | data type	| details                   |
 |----------------|:------------:|:--------------------------|
@@ -78,7 +78,7 @@
 * index on `user_id`
 * index on `group_id`
 
-`comments`
+### `comments`
 
 |column name      | data type	| details                   |
 |-----------------|:-----------:|:--------------------------|
@@ -97,9 +97,9 @@
 * index on `commentable_type`
 
 
-`interests`
+### `interests`
 
-|column name     | data type	details
+|column name     | data type	 | details
 |----------------|:-------------:|:--------------------------|
 |id	         | integer	 | not null, primary key     |
 |topic_titles  	 | string	 | not null                  |
@@ -107,9 +107,9 @@
 |created_at	 | datetime	 | not null                  |
 |updated_at	 | datetime	 | not null                  |
 
-`user_interests`
+### `user_interests`
 
-|column name     | data type	details
+|column name     | data type	 | details
 |----------------|:-------------:|:-------------------------------|
 |id	         | integer	 | not null, primary key          |
 |user_id  	 | integer	 | not null, indexed, foreign key |
@@ -122,9 +122,9 @@
 * index on `[:user_id, interest_id], unique: true`
 * index on `:user_id, unique: true`
 
-`group_memberships`
+### `group_memberships`
 
-|column name     | data type	details
+|column name     | data type	 | details
 |----------------|:-------------:|:-------------------------------|
 |id	         | integer	 | not null, primary key          |
 |user_id  	 | integer	 | not null, indexed, foreign key |
@@ -137,9 +137,9 @@
 * index on `[:user_id, group_id], unique: true`
 * index on `:user_id, unique: true`
 
-`event_responses`
+### `event_responses`
 
-|column name     | data type	details
+|column name     | data type	 | details
 |----------------|:-------------:|:-------------------------------|
 |id	         | integer	 | not null, primary key          |
 |user_id  	 | integer	 | not null, indexed, foreign key |
@@ -152,9 +152,9 @@
 * index on `[:user_id, event_id], unique: true`
 * index on `:user_id, unique: true`
 
-`group_interests`
+### `group_interests`
 
-|column name     | data type	details
+|column name     | data type	 | details
 |----------------|:-------------:|:-------------------------------|
 |id	         | integer	 | not null, primary key          |
 |interest_id  	 | integer	 | not null, indexed, foreign key |
@@ -170,9 +170,9 @@
 * index on username, unique: true
 * index on session_token, unique: true
 
-`event_interests`
+### `event_interests`
 
-|column name     | data type	details
+|column name     | data type	 | details
 |----------------|:-------------:|:-------------------------------|
 |id	         | integer	 | not null, primary key          |
 |interest_id  	 | integer	 | not null, indexed, foreign key |
