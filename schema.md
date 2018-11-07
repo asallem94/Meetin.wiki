@@ -37,6 +37,7 @@
 * index on `user_id`
 
 `events`
+
 |column name       | data type	   | details                   |
 |------------------|:-------------:|:--------------------------|
 |id	           | integer	   | not null, primary key     |
