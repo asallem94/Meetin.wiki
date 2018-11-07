@@ -5,7 +5,7 @@ Meetin, a Meetup clone, is a social media application that allows users to gathe
 ### 2. New account creation, login, and guest/demo login
   * Users can sign up, sign in, log out
   * Users can use a demo login to try the site
-  * Users can't use certain features without logging in (joing groups & events)
+  * Users can't use certain features without logging in (joining groups & events)
 ### 3. Groups and joining groups
   * Users can become members of groups
 ### 4. Events and RSVPs
