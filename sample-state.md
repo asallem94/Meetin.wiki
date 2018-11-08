@@ -1,12 +1,11 @@
+# sample state
 
 {
 
   entities: {
 
      Users:{
-
        1:{
-
           name: Sallem Ahmed,
           email: asallem94@gmail.com,
           bio: ...,
