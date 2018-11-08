@@ -1,4 +1,5 @@
-`{
+
+{
   entities: {
      Users:{
        1:{
@@ -10,7 +11,6 @@
      groups:{
        1:{
           title: App Academy Sept Cohort
-
          }
      }
      events:{
@@ -74,4 +74,4 @@
     chirpForm: ["Chirp body cannot be blank"],
   },
   session: { currentUserId: 25 }
-}`
+}
