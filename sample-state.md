@@ -3,6 +3,7 @@
 {
 
   entities: {
+
      Users:{
        1:{
           name: Sallem Ahmed,
@@ -70,10 +71,12 @@
   }
 
   ui: {
+
     loading: true/false
   },
 
   errors: {
+
     login: ["Incorrect username/password combination"],
     chirpForm: ["Chirp body cannot be blank"],
   },
