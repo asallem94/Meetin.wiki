@@ -22,7 +22,7 @@
 |column name       | data type	   | details                   |
 |------------------|:-------------:|:--------------------------|
 |id	           | integer	   | not null, primary key     |
-|user_id  	   | integer	   | not null, indexed, foreign key |
+|organizer_id  	   | integer	   | not null, indexed, foreign key |
 |title    	   | string	   | not null                  |
 |group_picture_url | string	   | not null                  |
 |city              | string	   | not null                  |
@@ -33,7 +33,7 @@
 |created_at	   | datetime	   | not null                  |
 |updated_at	   | datetime	   | not null                  |
 
-* `user_id` references users
+* `organizer_id` references users
 * index on `user_id`
 
 ### `events`
@@ -41,7 +41,7 @@
 |column name       | data type	   | details                   |
 |------------------|:-------------:|:--------------------------|
 |id	           | integer	   | not null, primary key     |
-|user_id           | integer	   | not null, indexed, foreign key |
+|host_id           | integer	   | not null, indexed, foreign key |
 |group_id    	   | integer	   | not null, indexed, foreign key |
 |title    	   | string	   | not null, indexed         |
 |event_picture_url | string	   | not null                  |
@@ -52,12 +52,10 @@
 |start_time	   | date	   | not null                  |
 |end_time	   | date	   | not null                  |
 |price	           | float	   | not null                  |
-|group_id          | integer	   | not null                  |
-|user_id           | integer	   | not null                  |
 |created_at	   | datetime	   | not null                  |
 |updated_at	   | datetime	   | not null                  |
 
-* `user_id` references users
+* `host_id` references users
 * `group_id` references groups
 * index on `user_id`
 * index on `group_id`
