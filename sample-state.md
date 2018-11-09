@@ -71,11 +71,18 @@
          }
      }
      discussions:{
-        1: {
-            description: ....,
-            attendees: [1, 5, 6],
-            interest_ids: [3, 4],
-           } 
+       1:{
+          group_id: 1,
+          questions: ....,
+          comments: [1, 5, 6],
+          interest_ids: [3, 4],
+         }
+       2:{
+          group_id: 2,
+          questions: ....,
+          attendees: [2, 3, 4],
+          interest_ids: [1, 2],
+         }
      }
      interests:{
        1:{
@@ -93,8 +100,8 @@
           title: ...
           image_url: ...
          }
-       3:{
-          id: 3
+       4:{
+          id: 4
           title: ...
           image_url: ...
          }
