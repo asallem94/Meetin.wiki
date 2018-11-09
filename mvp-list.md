@@ -18,7 +18,9 @@ Meetin, a Meetup clone, is a social media application that allows users to gathe
   * Users can view upcoming events for group
   * events are linked to show page
   * style calendar by day and page will hold events in the current month 
-### 6. Search by location and group info (name, description) (11/18/2020 2 day)
-  * Users can search for events and groups based on inputed filters
+### 6. Search by location and group info (name, description) (11/18/2020 3 day)
+  * Users can search for events and groups based on location input filters
+
 Bonus: Categories
+
 Bonus: Calendar (for all groups in search results)
