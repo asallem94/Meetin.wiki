@@ -24,7 +24,7 @@
           joinedGroups: [3, 2, 5]
          },
        3:{
-          name: Machu,
+          name: Mashu,
           email: test3@gmail.com,
           image_url: machu.png,
           bio: "I love creating websites and have been specializing in frontend applications with javascript",
