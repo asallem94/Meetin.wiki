@@ -7,13 +7,15 @@ Meetin, a Meetup clone, is a social media application that allows users to gathe
   * Users can use a demo login to try the site
   * Users can't use certain features without logging in (joining groups & events)
 ### 3. creating and joining groups (11/17/2020 2 day)
-  * Users can become members of groups
   * Users can create groups
-  * Can create discussions and comment if members
+  * Users can become members of groups
+  * Users can unjoin groups
+  * create group show show page
 ### 4. Events and RSVPs (11/18/2020 1 day)
   * Users can join events that they are members of
   * Users can create events for groups they are members of
   * Users can unjoin events
+  * create event show page that has map view for location and event description
 ### 5. Calendar (on group page) (11/19/2020 1 day)
   * Users can view upcoming events for group
   * events are linked to show page
@@ -22,5 +24,5 @@ Meetin, a Meetup clone, is a social media application that allows users to gathe
   * Users can search for events and groups based on location input filters
   * Users will be shown events and groups based on interests
   * events and groups will be sorted by location
-
+Bonus: Can create discussions and comment on groups if members
 Bonus: Calendar (for all groups in search results)
