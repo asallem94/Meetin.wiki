@@ -17,6 +17,7 @@ The following routes, defined in App, will render components between NavBar and 
   * General Info
   * Detail
   * members
+  * google maps api with marker for location
 * / find page
   * find by Group
   * find by Event
