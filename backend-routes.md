@@ -22,5 +22,4 @@
 * POST /api/group-membership - join group
 * DELETE /api/group-membership/:membershipId - unjoin group
 ## Event Attendance
-* POST /api/event-attendance - attend event
-* DELETE /api/event-attendance/:attendanceId - don't attend
+* POST /api/event-attendance - RSVP attending or not
