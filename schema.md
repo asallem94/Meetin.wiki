@@ -60,6 +60,39 @@
 * index on `user_id`
 * index on `group_id`
 
+
+### `group_memberships`
+
+|column name     | data type	 | details
+|----------------|:-------------:|:-------------------------------|
+|id	         | integer	 | not null, primary key          |
+|user_id  	 | integer	 | not null, indexed, foreign key |
+|group_id        | integer	 | not null, indexed, foreign key |
+|created_at	 | datetime	 | not null                       |
+|updated_at	 | datetime	 | not null                       |
+
+* `user_id` references users
+* `group_id` references interests
+* index on `[:user_id, group_id], unique: true`
+* index on `:user_id, unique: true`
+
+### `event_responses`
+
+|column name     | data type	 | details
+|----------------|:-------------:|:-------------------------------|
+|id	         | integer	 | not null, primary key          |
+|user_id  	 | integer	 | not null, indexed, foreign key |
+|event_id        | integer	 | not null, indexed, foreign key |
+|created_at	 | datetime	 | not null                       |
+|updated_at	 | datetime	 | not null                       |
+
+* `user_id` references users
+* `event_id` references events
+* index on `[:user_id, event_id], unique: true`
+* index on `:user_id, unique: true`
+
+# Bonus
+
 ### `discussions`
 
 |column name     | data type	| details                   |
@@ -118,36 +151,6 @@
 * `user_id` references users
 * `interest_id` references interests
 * index on `[:user_id, interest_id], unique: true`
-* index on `:user_id, unique: true`
-
-### `group_memberships`
-
-|column name     | data type	 | details
-|----------------|:-------------:|:-------------------------------|
-|id	         | integer	 | not null, primary key          |
-|user_id  	 | integer	 | not null, indexed, foreign key |
-|group_id        | integer	 | not null, indexed, foreign key |
-|created_at	 | datetime	 | not null                       |
-|updated_at	 | datetime	 | not null                       |
-
-* `user_id` references users
-* `group_id` references interests
-* index on `[:user_id, group_id], unique: true`
-* index on `:user_id, unique: true`
-
-### `event_responses`
-
-|column name     | data type	 | details
-|----------------|:-------------:|:-------------------------------|
-|id	         | integer	 | not null, primary key          |
-|user_id  	 | integer	 | not null, indexed, foreign key |
-|event_id        | integer	 | not null, indexed, foreign key |
-|created_at	 | datetime	 | not null                       |
-|updated_at	 | datetime	 | not null                       |
-
-* `user_id` references users
-* `event_id` references events
-* index on `[:user_id, event_id], unique: true`
 * index on `:user_id, unique: true`
 
 ### `group_interests`
