@@ -12,22 +12,26 @@
           organizedGroupsIds: [1, 3],
           eventsAttending: [1, 3, 5],
           joinedGroups: [3, 2, 5]
-         }
+         },
        2:{
           name: Simcha,
           email: test2@gmail.com,
           image_url: simcha.png
           bio: "Tech is a great industry to explore creativity and passion",
           hostingEventIds: [2],
-          organizedGroupsIds: [2]
-         }
+          organizedGroupsIds: [2],
+          eventsAttending: [1, 3, 4],
+          joinedGroups: [3, 2, 5]
+         },
        3:{
           name: Machu,
           email: test3@gmail.com,
           image_url: machu.png,
           bio: "I love creating websites and have been specializing in frontend applications with javascript",
           hostingEventIds: [],
-          organizedGroupsIds: []
+          organizedGroupsIds: [],
+          eventsAttending: [1, 2, 4],
+          joinedGroups: [3, 2, 5]
          }
      }
      groups:{
@@ -38,7 +42,7 @@
           latitude: 74.003459,
           longitude: 40.755293,
           description: ....,
-          organizer: [2]
+          organizerId: 2
           memberCount: 4,
          }
      }
@@ -49,8 +53,11 @@
           address: 22 W 38th St 10018 NY, New York,
           longitude: -73.984022,
           latitude: 40.751343,
+          startDate: Dec 3, 2018 9:00 am
+          endDate: Dec 3, 2018 6:00 pm
           description: "Lets start getting a head start on studying for recursion",
-          host: [1]
+          host: 1,
+          attendeesCount: 3,
           attendees: [1, 5, 6],
          }
      }
