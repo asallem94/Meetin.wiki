@@ -8,7 +8,19 @@ Our components are organized as follows:
     * Footer
 The following routes, defined in App, will render components between NavBar and Footer.
 
-* /
+* /Group Show Page
+  * Image
+  * General Info
+  * Detail
+* /events Show page
+  * Image
+  * General Info
+  * Detail
+  * members
+* / find page
+  * find by Group
+  * find by Event
+  * find with location filter
   * Splash
 * /login
   * SessionForm
