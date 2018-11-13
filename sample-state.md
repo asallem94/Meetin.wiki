@@ -6,44 +6,28 @@
        1:{
           name: Sallem Ahmed,
           email: test1@gmail.com,
-          bio: ...,
-          hosting_event_ids: [1],
-          hosting_event_ids: [1, 3]
+          image_url: sallem.png
+          bio: "I am trying to get to know more people in the tech industry and build my knowledge through the network I create",
+          hostingEventIds: [1],
+          organizedGroupsIds: [1, 3],
+          eventsAttending: [1, 3, 5],
+          joinedGroups: [3, 2, 5]
          }
        2:{
           name: Simcha,
           email: test2@gmail.com,
-          bio: ...,
-          hosting_event_ids: [2],
-          hosting_event_ids: [2]
+          image_url: simcha.png
+          bio: "Tech is a great industry to explore creativity and passion",
+          hostingEventIds: [2],
+          organizedGroupsIds: [2]
          }
        3:{
           name: Machu,
           email: test3@gmail.com,
-          bio: ...,
-          hosting_event_ids: [],
-          hosting_event_ids: []
-         }
-       4:{
-          name: Oliver,
-          email: test4@gmail.com,
-          bio: ...,
-          hosting_event_ids: [],
-          hosting_event_ids: []
-         }
-       5:{
-          name: Brian,
-          email: test5@gmail.com,
-          bio: ...,
-          hosting_event_ids: [],
-          hosting_event_ids: []
-         }
-       6:{
-          name: Mateus,
-          email: test6@gmail.com,
-          bio: ...,
-          hosting_event_ids: [],
-          hosting_event_ids: []
+          image_url: machu.png,
+          bio: "I love creating websites and have been specializing in frontend applications with javascript",
+          hostingEventIds: [],
+          organizedGroupsIds: []
          }
      }
      groups:{
@@ -51,25 +35,47 @@
           title: "App Academy Sept Cohort",
           img_url: "image/app_accademy.png",
           city: New York,
-          longitude: ....,
-          latitude: ....,
+          latitude: 74.003459,
+          longitude: 40.755293,
           description: ....,
-          member_ids: [1, 4, 5, 6],
-          interest_ids: [1, 3, 4],
+          organizer: [2]
+          memberCount: 4,
          }
      }
      events:{
        1:{
           title: "Study for Assessment 1",
           img_url: "image/sudying_hard.png",
-          city: New York,
-          longitude: ....,
-          latitude: ....,
-          description: ....,
+          address: 22 W 38th St 10018 NY, New York,
+          longitude: -73.984022,
+          latitude: 40.751343,
+          description: "Lets start getting a head start on studying for recursion",
+          host: [1]
           attendees: [1, 5, 6],
-          interest_ids: [3, 4],
          }
      }
+  }
+
+  ui: {
+
+    loading: true/false
+  },
+
+  errors: {
+
+    login: ["Incorrect username/password combination"],
+    commentForm: ["comment cannot be blank"],
+  },
+
+  session: { currentUserId: 25 }
+
+}
+
+
+
+BOUNUS:
+
+
      discussions:{
        1:{
           group_id: 1,
@@ -132,20 +138,4 @@
           commentable_type: discussion
          }
      }
-  }
-
-  ui: {
-
-    loading: true/false
-  },
-
-  errors: {
-
-    login: ["Incorrect username/password combination"],
-    commentForm: ["comment cannot be blank"],
-  },
-
-  session: { currentUserId: 25 }
-
-}
 ```
